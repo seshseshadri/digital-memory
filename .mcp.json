@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "digital-memory": {
+      "command": "uv",
+      "args": ["run", "--quiet", "dm-server", "--agent", "claude-code"]
+    }
+  }
+}
